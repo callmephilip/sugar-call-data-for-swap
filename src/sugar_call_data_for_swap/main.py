@@ -2,7 +2,7 @@ import argparse, asyncio
 from json import dumps
 from sugar import get_async_chain
 from sugar.swap import setup_planner
-
+from sugar.helpers import apply_slippage
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Generate swap transaction data")
@@ -31,7 +31,8 @@ async def main_async():
 
         print(dumps({
             "commands": planner.commands,
-            "inputs": pretty_inputs
+            "inputs": pretty_inputs,
+            "minAmountOut": apply_slippage(quote.amount_out, args.slippage),
         }))
 
 
