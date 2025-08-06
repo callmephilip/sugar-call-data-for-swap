@@ -11,7 +11,7 @@ A CLI tool to generate swap transaction data using the Sugar SDK from Velodrome 
 You can run this tool directly using `uvx` without installing it locally:
 
 ```bash
-uvx --from git+https://github.com/callmephilip/sugar-call-data-for-swap app --chain_id 10 --from_token_address 0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85 --to_token_address 0x9560e827aF36c94D2Ac33a39bCE1Fe78631088Db --account 0x1e7A6B63F98484514610A9F0D5b399d4F7a9b1dA --amount 10000000 --slippage 0.01
+uvx --refresh --from git+https://github.com/callmephilip/sugar-call-data-for-swap app --chain_id 10 --from_token_address 0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85 --to_token_address 0x9560e827aF36c94D2Ac33a39bCE1Fe78631088Db --account 0x1e7A6B63F98484514610A9F0D5b399d4F7a9b1dA --amount 10000000 --slippage 0.01
 ```
 
 ### Parameters
