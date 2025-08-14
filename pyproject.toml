@@ -10,7 +10,7 @@ authors = [
     {name = "Philip", email = "philip@example.com"},
 ]
 dependencies = [
-    "sugar @ git+https://github.com/velodrome-finance/sugar-sdk.git@v0.3.0",
+    "sugar @ git+https://github.com/velodrome-finance/sugar-sdk.git@5491d084711247ecaba73a5f20715c6a3d1c3491",
 ]
 requires-python = ">=3.9"
 classifiers = [

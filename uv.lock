@@ -1440,8 +1440,8 @@ wheels = [
 
 [[package]]
 name = "sugar"
-version = "0.3.0"
-source = { git = "https://github.com/velodrome-finance/sugar-sdk.git?rev=v0.3.0#b5d384399a8d09063e9df7cf87985729da63fc9d" }
+version = "0.3.1"
+source = { git = "https://github.com/velodrome-finance/sugar-sdk.git?rev=5491d084711247ecaba73a5f20715c6a3d1c3491#5491d084711247ecaba73a5f20715c6a3d1c3491" }
 dependencies = [
     { name = "async-lru" },
     { name = "cachetools" },
@@ -1464,7 +1464,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "sugar", git = "https://github.com/velodrome-finance/sugar-sdk.git?rev=v0.3.0" }]
+requires-dist = [{ name = "sugar", git = "https://github.com/velodrome-finance/sugar-sdk.git?rev=5491d084711247ecaba73a5f20715c6a3d1c3491" }]
 
 [[package]]
 name = "toolz"
